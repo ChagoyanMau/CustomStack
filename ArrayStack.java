@@ -1,3 +1,4 @@
+
 package CustomStack;
 
 import java.util.Arrays;
@@ -51,10 +52,13 @@ public class ArrayStack<T> implements MyStack<T> {
     public int size() {
         return top;
     }
+    
     @Override
     public void clear() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'clear'");
+        for (int i = 0; i < top; i++) {
+            data[i] = null;
+        }
+        top = 0;
     }
 
     public void addCapacity(){
@@ -65,6 +69,7 @@ public class ArrayStack<T> implements MyStack<T> {
 
         }
     }
+    
     @Override
     public void println() {
         if (isEmpy()) {
@@ -82,4 +87,3 @@ public class ArrayStack<T> implements MyStack<T> {
         System.out.println();
     }
 }
-    

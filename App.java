@@ -8,13 +8,19 @@ public class App {
         myStack.push(3);
         myStack.push(4);
         myStack.push(5);
-        //imprimen
-      myStack.println();
+        
+        //imprimir después de agregar elementos
+        myStack.println();
         
         //quitar un elemento
         myStack.pop();
         
         //imprimir después de pop
+        myStack.println();
+        
+        //vaciar el stack con clear
+        myStack.clear();
+        System.out.println("Después de clear:");
         myStack.println();
     }
 }
